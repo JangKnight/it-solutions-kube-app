@@ -1,0 +1,12 @@
+services:
+  server:
+    image: anthonysjhenry633/itsolutions-kube-app:latest
+    env_file:
+      - .env
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    expose:
+      - "4000"
+    volumes:
+      - ./backend:/app
